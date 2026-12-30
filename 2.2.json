@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Resume Analyzer",
+      "request": "launch",
+      "mainClass": "resume.Main",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java",
+      "name": "Run Self-Test",
+      "request": "launch",
+      "mainClass": "resume.SelfTest",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
